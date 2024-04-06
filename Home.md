@@ -101,6 +101,10 @@ Con la orden de que el mensaje partiera desde el computador 1 y llegara al compu
 
 En el presente laboratorio, se ha podido observar el funcionamiento de una red VLAN aplicada a un ejemplo de un entorno real, como lo es el de una oficina o empresa, puesto que uno de los objetivos era segmentar la red en distintas secciones como "Tesorería", "Marketing" y "Tecnología", dando a entender que se estaba tomando el ejemplo de un entorno laboral. Por otra parte, se ha podido observar la importancia de la aplicación del protocolo STP, o RSTP en este caso con el fin de evitar el bucle del tráfico de datos en la red, para ejemplificar y exponer la funcionalidad de dicho protocolo, se tiene el caso dentro de la misma práctica del laboratorio, pues sin la configuración del protocolo, era imposible realizar la conexión de los computadores con sus respectivas puertas de enlace.
 
+## Grupo
+
+Juan Diego Campo Conde
+Juan Sebastián Ayala Silva
 
 ## Referencias
 
